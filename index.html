@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EL GALPÓN — Ferretería &amp; Maquinaria | Herramientas, máquinas y precio mayorista</title>
+<meta name="description" content="Ferretería EL GALPÓN: más de 190 herramientas, máquinas e insumos de las mejores marcas. Precios mayoristas por volumen, despacho a todo Chile y garantía real. Desde 1987.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M32 4 56 18v28L32 60 8 46V18Z' fill='%23E39A2D' stroke='%232A2118' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='10' fill='%23F3EBDD' stroke='%232A2118' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Caveat:wght@500;700&family=Work+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#catalogo">Ir al catálogo</a>
+
+<!-- ══════════ TOPBAR ══════════ -->
+<div class="topbar">
+  <div class="wrap topbar-in">
+    <span class="topbar-item">🚚 Despacho a todo Chile en 24/48 h</span>
+    <span class="topbar-item topbar-mid">Compra sobre <b>$60.000</b> = envío <b>GRATIS</b></span>
+    <span class="topbar-item">☎ +56 2 2555 1987 &nbsp;·&nbsp; Lu–Sá 8:30 a 19:00</span>
+  </div>
+</div>
+
+<!-- ══════════ HEADER ══════════ -->
+<header class="header" id="siteHeader">
+  <div class="wrap header-in">
+    <a class="logo" href="#inicio" aria-label="EL GALPÓN, ir al inicio">
+      <span class="logo-nut" aria-hidden="true">
+        <svg viewBox="0 0 64 64"><path d="M32 4 56 18v28L32 60 8 46V18Z" fill="var(--amber)" stroke="var(--ink)" stroke-width="4"/><circle cx="32" cy="32" r="10" fill="var(--paper)" stroke="var(--ink)" stroke-width="4"/></svg>
+      </span>
+      <span class="logo-txt">
+        <span class="logo-name">EL GALPÓN</span>
+        <span class="logo-sub">FERRETERÍA &amp; MAQUINARIA · DESDE 1987</span>
+      </span>
+    </a>
+
+    <div class="search" role="search">
+      <svg class="search-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+      <input id="searchInput" type="search" placeholder="Busca taladro, disco de corte, Makita…" autocomplete="off" aria-label="Buscar productos">
+      <div id="searchSug" class="search-sug" hidden></div>
+    </div>
+
+    <nav class="header-nav" aria-label="Secciones">
+      <a href="#ofertas">Ofertas</a>
+      <a href="#catalogo">Catálogo</a>
+      <a href="#mayorista" class="nav-may">Mayorista</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="hbtn" id="favBtn" data-action="toggle-favs" aria-label="Ver favoritos" title="Favoritos">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5C6 16 3 12.6 3 8.9 3 6.2 5.1 4 7.8 4c1.7 0 3.2.8 4.2 2.2C13 4.8 14.5 4 16.2 4 18.9 4 21 6.2 21 8.9c0 3.7-3 7.1-9 11.6Z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>
+        <span class="hbtn-badge" id="favCount" hidden>0</span>
+      </button>
+      <button class="hbtn hbtn-cart" id="cartBtn" data-action="cart-open" aria-label="Abrir carro de compras">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2.5l2.2 11.2a1.6 1.6 0 0 0 1.6 1.3h8.6a1.6 1.6 0 0 0 1.6-1.2L21.5 8H6.1" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="20.4" r="1.7" fill="currentColor"/><circle cx="17.6" cy="20.4" r="1.7" fill="currentColor"/></svg>
+        <span class="hbtn-badge" id="cartCount" hidden>0</span>
+        <span class="hbtn-label">Carro</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Chips de categorías -->
+  <div class="catbar">
+    <div class="wrap">
+      <div class="catbar-scroll" id="catChips" role="tablist" aria-label="Filtrar por categoría"></div>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- ══════════ HERO ══════════ -->
+<section class="hero" id="inicio">
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <span class="kicker rise" style="--d:0ms">— ferretería &amp; maquinaria —</span>
+      <h1 class="hero-title rise" style="--d:80ms">FIERRO,<br>OFICIO Y<br><em>BUEN PRECIO.</em></h1>
+      <p class="hero-sub rise" style="--d:160ms">Más de <b>190 productos</b> y <b>40 marcas</b> de verdad: Bosch, Makita, DeWalt, Bahco y las que usa el maestro. Si compras por volumen, el precio baja solo — así de simple.</p>
+      <div class="hero-cta rise" style="--d:240ms">
+        <a class="btn btn-primary btn-lg" href="#catalogo">Ver catálogo
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a class="btn btn-green btn-lg" href="#mayorista">Precios mayoristas</a>
+      </div>
+      <ul class="hero-trust rise" style="--d:320ms">
+        <li>✔ Despacho 24/48 h</li>
+        <li>✔ Garantía real 6 meses</li>
+        <li>✔ Pago seguro Webpay</li>
+      </ul>
+    </div>
+
+    <div class="hero-board rise" style="--d:200ms" aria-hidden="true">
+      <div class="pegboard">
+        <div class="pegboard-rail"></div>
+        <div id="heroTools" class="hero-tools"></div>
+        <span class="hero-note">¡precios de galpón!</span>
+        <span class="stamp hero-stamp">DESDE 1987<small>CALIDAD PROBADA</small></span>
+      </div>
+      <span class="tag-sticker">HASTA<br><b>−35%</b><br>x mayor</span>
+    </div>
+  </div>
+  <div class="saw-edge" aria-hidden="true"></div>
+</section>
+
+<!-- ══════════ SERVICIOS ══════════ -->
+<section class="services">
+  <div class="wrap services-grid">
+    <div class="service reveal" style="--d:0ms">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M6 18h30v24H6zM36 26h12l8 8v8H36z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><circle cx="16" cy="46" r="5" fill="var(--amber)" stroke="currentColor" stroke-width="3"/><circle cx="46" cy="46" r="5" fill="var(--amber)" stroke="currentColor" stroke-width="3"/><path d="M12 26h12M12 32h8" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+      <div><h3>Despacho 24/48 h</h3><p>A todo Chile. Gratis sobre $60.000.</p></div>
+    </div>
+    <div class="service reveal" style="--d:70ms">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 24 32 10l22 14v28H10z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M24 52V36h16v16" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><circle cx="32" cy="26" r="4" fill="var(--amber)" stroke="currentColor" stroke-width="2.4"/></svg>
+      <div><h3>Retiro en tienda</h3><p>Listo en 2 horas, sin costo.</p></div>
+    </div>
+    <div class="service reveal" style="--d:140ms">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6 52 14v16c0 13-8 22-20 28C20 52 12 43 12 30V14Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="m22 32 7 7 13-14" fill="none" stroke="var(--amber)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div><h3>Garantía real</h3><p>6 meses en toda la tienda.</p></div>
+    </div>
+    <div class="service reveal" style="--d:210ms">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="24" fill="none" stroke="currentColor" stroke-width="3"/><path d="M32 18v6m0 16v6m10-14h-6m-14 0h6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="32" cy="32" r="7" fill="var(--amber)" stroke="currentColor" stroke-width="3"/></svg>
+      <div><h3>Asesoría de oficio</h3><p>Te atiende gente que sabe de obra.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ CATEGORÍAS ══════════ -->
+<section class="section" id="categorias">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <span class="kicker">todo lo que necesita tu obra</span>
+      <h2 class="sec-title">CATEGORÍAS DEL GALPÓN</h2>
+      <div class="sec-rule" aria-hidden="true"><i></i><svg viewBox="0 0 24 24"><path d="M12 2 21 7v10l-9 5-9-5V7Z" fill="var(--amber)" stroke="var(--ink)" stroke-width="1.6"/><circle cx="12" cy="12" r="3.6" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.6"/></svg><i></i></div>
+    </header>
+    <div class="cat-grid" id="catGrid"></div>
+  </div>
+</section>
+
+<!-- ══════════ OFERTAS ══════════ -->
+<section class="section section-alt" id="ofertas">
+  <div class="saw-edge saw-top" aria-hidden="true"></div>
+  <div class="wrap">
+    <header class="sec-head sec-head-split reveal">
+      <div>
+        <span class="kicker">se acaban el domingo</span>
+        <h2 class="sec-title">OFERTAS DE LA SEMANA</h2>
+      </div>
+      <div class="countdown" aria-label="Tiempo restante de las ofertas">
+        <span class="cd"><b id="cdD">0</b><small>días</small></span><i>:</i>
+        <span class="cd"><b id="cdH">0</b><small>hrs</small></span><i>:</i>
+        <span class="cd"><b id="cdM">0</b><small>min</small></span><i>:</i>
+        <span class="cd"><b id="cdS">0</b><small>seg</small></span>
+      </div>
+    </header>
+    <div class="carousel reveal">
+      <button class="car-arrow car-prev" data-action="car-prev" aria-label="Ofertas anteriores">‹</button>
+      <div class="car-track" id="ofertasTrack"></div>
+      <button class="car-arrow car-next" data-action="car-next" aria-label="Más ofertas">›</button>
+    </div>
+  </div>
+  <div class="saw-edge" aria-hidden="true"></div>
+</section>
+
+<!-- ══════════ CATÁLOGO ══════════ -->
+<section class="section" id="catalogo">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <span class="kicker">el mesón completo</span>
+      <h2 class="sec-title">CATÁLOGO</h2>
+      <div class="sec-rule" aria-hidden="true"><i></i><svg viewBox="0 0 24 24"><path d="M12 2 21 7v10l-9 5-9-5V7Z" fill="var(--amber)" stroke="var(--ink)" stroke-width="1.6"/><circle cx="12" cy="12" r="3.6" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.6"/></svg><i></i></div>
+    </header>
+
+    <div class="toolbar reveal">
+      <div class="toolbar-row">
+        <p class="result-count" id="resultCount" aria-live="polite"></p>
+        <div class="toolbar-controls">
+          <label class="switch" title="Mostrar solo productos con precio por volumen">
+            <input type="checkbox" id="mayToggle">
+            <span class="switch-track"><span class="switch-thumb"></span></span>
+            <span class="switch-label">Solo precio mayorista</span>
+          </label>
+          <select id="sortSel" class="select" aria-label="Ordenar productos">
+            <option value="relevance">Relevancia</option>
+            <option value="sold">Más vendidos</option>
+            <option value="priceAsc">Menor precio</option>
+            <option value="priceDesc">Mayor precio</option>
+            <option value="rating">Mejor evaluados</option>
+          </select>
+          <button class="btn btn-ghost btn-sm" id="clearFilters" data-action="clear-filters">Limpiar filtros</button>
+        </div>
+      </div>
+      <div class="brand-chips" id="brandChips" aria-label="Filtrar por marca"></div>
+    </div>
+
+    <div class="grid" id="grid"></div>
+    <div class="grid-empty" id="gridEmpty" hidden>
+      <p class="grid-empty-ico" aria-hidden="true">🔍</p>
+      <h3>No encontramos nada con esos filtros</h3>
+      <p>Prueba con otra palabra o <button class="linklike" data-action="clear-filters">limpia los filtros</button>.</p>
+    </div>
+    <div class="loadmore-wrap">
+      <button class="btn btn-ghost" id="loadMore" data-action="load-more">Cargar más productos ↓</button>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ MAYORISTA ══════════ -->
+<section class="mayorista" id="mayorista">
+  <div class="saw-edge saw-top saw-green" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="may-head reveal">
+      <div>
+        <span class="kicker kicker-light">¿compras por volumen? esto es pa' ti</span>
+        <h2 class="sec-title">CANAL <em>MAYORISTA</em></h2>
+        <p class="may-lead">Maestros, contratistas y empresas: acá el precio <b>baja solo con la cantidad</b>. Sin trámite, sin registro — agregas al carro y el descuento se aplica automático.</p>
+      </div>
+      <span class="stamp stamp-cream may-stamp">HASTA −35%<small>POR VOLUMEN</small></span>
+    </div>
+
+    <div class="may-tiers">
+      <div class="may-tier reveal" style="--d:0ms">
+        <span class="may-tier-n">10+</span>
+        <h3>Por decena</h3>
+        <p>Consumibles como brochas, guantes, teflón o ampolletas bajan desde 10 unidades.</p>
+      </div>
+      <div class="may-tier may-tier-hot reveal" style="--d:90ms">
+        <span class="may-tier-n">20+</span>
+        <h3>Por caja</h3>
+        <p>Discos de corte, tornillería y fijaciones a precio de caja desde 20 unidades. El clásico del maestro.</p>
+      </div>
+      <div class="may-tier reveal" style="--d:180ms">
+        <span class="may-tier-n">50+</span>
+        <h3>Obra completa</h3>
+        <p>Lijas, pernos y volúmenes de obra. ¿Necesitas más? Pide cotización y te armamos precio a medida.</p>
+      </div>
+    </div>
+
+    <div class="may-example reveal">
+      <div class="may-example-copy">
+        <span class="may-example-kicker">ejemplo real ↓</span>
+        <h3>Disco de corte 4½" <span class="muted">(la “galleta” de siempre)</span></h3>
+        <div class="may-math">
+          <span class="may-price-old">1 unidad → <b>$1.290</b></span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="may-price-new">20+ unidades → <b>$890 c/u</b></span>
+        </div>
+        <p class="may-save">Llevando la caja de 20 <b>ahorras $8.000</b> — como 6 discos gratis.</p>
+      </div>
+      <div class="may-example-cta">
+        <button class="btn btn-primary" data-action="may-demo">Probar en el carro</button>
+        <button class="btn btn-cream" data-action="cot-open">Pedir cotización empresa</button>
+      </div>
+    </div>
+
+    <h3 class="may-grid-title reveal">Los favoritos del canal mayorista</h3>
+    <div class="grid grid-may" id="mayGrid"></div>
+  </div>
+  <div class="saw-edge saw-green-b" aria-hidden="true"></div>
+</section>
+
+<!-- ══════════ MARCAS ══════════ -->
+<section class="brands" id="marcas">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <span class="kicker">trabajamos con las que aguantan</span>
+      <h2 class="sec-title">MARCAS DE VERDAD</h2>
+    </header>
+  </div>
+  <div class="marquee" aria-hidden="true"><div class="marquee-in" id="marqueeInner"></div></div>
+</section>
+
+<!-- ══════════ OPINIONES ══════════ -->
+<section class="section" id="opiniones">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <span class="kicker">palabra de maestro</span>
+      <h2 class="sec-title">LO QUE DICEN EN LA OBRA</h2>
+    </header>
+    <div class="quotes">
+      <figure class="quote reveal" style="--d:0ms">
+        <blockquote>“Compro las galletas por caja de 20 hace años. En ninguna parte me dan ese precio sin pelear.”</blockquote>
+        <figcaption><b>Luis Contreras</b><span>Maestro carpintero · La Florida</span><span class="quote-stars">★★★★★</span></figcaption>
+      </figure>
+      <figure class="quote reveal" style="--d:90ms">
+        <blockquote>“Pedí 3 soldadoras y EPP para la cuadrilla un lunes; el martes estaba todo en obra. Seriedad total.”</blockquote>
+        <figcaption><b>Carla Muñoz</b><span>Constructora CM Ltda.</span><span class="quote-stars">★★★★★</span></figcaption>
+      </figure>
+      <figure class="quote reveal" style="--d:180ms">
+        <blockquote>“Te atiende gente que sabe. Les dije el problema y me armaron la solución completa, sin venderme de más.”</blockquote>
+        <figcaption><b>Pedro Salazar</b><span>Gásfiter autorizado SEC</span><span class="quote-stars">★★★★☆</span></figcaption>
+      </figure>
+    </div>
+    <div class="stats reveal">
+      <div class="stat"><b>39</b><span>años de oficio</span></div>
+      <div class="stat"><b>+190</b><span>productos en catálogo</span></div>
+      <div class="stat"><b>+40</b><span>marcas de confianza</span></div>
+      <div class="stat"><b>+12.000</b><span>maestros nos prefieren</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ NEWSLETTER ══════════ -->
+<section class="news">
+  <div class="wrap news-in reveal">
+    <div>
+      <h2 class="news-title">LA LISTA DEL MAESTRO</h2>
+      <p>Ofertas de galpón todos los lunes. Nada de spam, puro fierro.</p>
+    </div>
+    <form class="news-form" id="newsForm" novalidate>
+      <input type="email" id="newsEmail" placeholder="tucorreo@ejemplo.cl" aria-label="Tu correo" required>
+      <button class="btn btn-primary" type="submit">Suscribirme</button>
+    </form>
+  </div>
+</section>
+
+<!-- ══════════ FOOTER ══════════ -->
+<footer class="footer" id="contacto">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <a class="logo logo-foot" href="#inicio">
+        <span class="logo-nut" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M32 4 56 18v28L32 60 8 46V18Z" fill="var(--amber)" stroke="var(--cream)" stroke-width="4"/><circle cx="32" cy="32" r="10" fill="var(--ink)" stroke="var(--cream)" stroke-width="4"/></svg></span>
+        <span class="logo-txt"><span class="logo-name">EL GALPÓN</span><span class="logo-sub">FERRETERÍA &amp; MAQUINARIA</span></span>
+      </a>
+      <p>Fierro, oficio y buen precio desde 1987. Atendemos a maestros, empresas y a cualquiera que quiera hacer las cosas bien.</p>
+      <div class="pay-badges" aria-label="Medios de pago"><span>Webpay</span><span>Débito</span><span>Crédito</span><span>Transferencia</span><span>Efectivo</span></div>
+    </div>
+    <nav class="footer-col" aria-label="Catálogo">
+      <h3>Catálogo</h3>
+      <a href="#catalogo" data-action="foot-cat" data-cat="electricas">Herramientas eléctricas</a>
+      <a href="#catalogo" data-action="foot-cat" data-cat="manuales">Herramientas manuales</a>
+      <a href="#catalogo" data-action="foot-cat" data-cat="maquinas">Máquinas y equipos</a>
+      <a href="#catalogo" data-action="foot-cat" data-cat="abrasivos">Discos y abrasivos</a>
+      <a href="#catalogo" data-action="foot-cat" data-cat="seguridad">Seguridad industrial</a>
+      <a href="#ofertas">Ofertas de la semana</a>
+    </nav>
+    <nav class="footer-col" aria-label="Ayuda">
+      <h3>Ayuda</h3>
+      <a href="#!">Despachos y retiros</a>
+      <a href="#!">Cambios y devoluciones</a>
+      <a href="#!">Garantía 6 meses</a>
+      <a href="#!">Medios de pago</a>
+      <a href="#mayorista">Canal mayorista</a>
+    </nav>
+    <div class="footer-col" aria-label="Contacto">
+      <h3>Visítanos</h3>
+      <p>Av. Los Aromos 1420,<br>Puente Alto, Santiago</p>
+      <p>☎ +56 2 2555 1987<br>✉ hola@elgalpon.cl</p>
+      <p><b>Horario</b><br>Lu–Vi 8:30–19:00 · Sá 9:00–14:00</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="wrap footer-bottom-in">
+      <span>© 2026 Ferretería EL GALPÓN — Sitio de demostración.</span>
+      <span>Hecho con fierro y cariño 🔩</span>
+    </div>
+  </div>
+</footer>
+</main>
+
+<!-- ══════════ OVERLAY + CARRO ══════════ -->
+<div class="overlay" id="overlay" hidden></div>
+
+<aside class="drawer" id="cartDrawer" aria-label="Carro de compras" aria-hidden="true">
+  <header class="drawer-head">
+    <h2>Tu carro <span id="drawerCount" class="drawer-count"></span></h2>
+    <button class="xbtn" data-action="cart-close" aria-label="Cerrar carro">✕</button>
+  </header>
+  <div class="drawer-ship" id="shipBar">
+    <p id="shipMsg"></p>
+    <div class="shipbar"><div class="shipbar-fill" id="shipFill"></div></div>
+  </div>
+  <div class="drawer-items" id="cartItems"></div>
+  <footer class="drawer-foot" id="cartFoot">
+    <div class="totals" id="cartTotals"></div>
+    <button class="btn btn-primary btn-block" id="checkoutOpen" data-action="checkout-open">Finalizar compra</button>
+    <button class="linklike drawer-clear" data-action="cart-clear">Vaciar carro</button>
+  </footer>
+</aside>
+
+<!-- ══════════ VISTA RÁPIDA ══════════ -->
+<div class="modal" id="qvModal" hidden role="dialog" aria-modal="true" aria-label="Vista rápida de producto">
+  <div class="modal-card modal-qv">
+    <button class="xbtn modal-x" data-action="modal-close" aria-label="Cerrar">✕</button>
+    <div id="qvBody"></div>
+  </div>
+</div>
+
+<!-- ══════════ CHECKOUT ══════════ -->
+<div class="modal" id="ckModal" hidden role="dialog" aria-modal="true" aria-label="Finalizar compra">
+  <div class="modal-card modal-ck">
+    <button class="xbtn modal-x" data-action="modal-close" aria-label="Cerrar">✕</button>
+    <div id="ckBody"></div>
+  </div>
+</div>
+
+<!-- ══════════ COTIZACIÓN ══════════ -->
+<div class="modal" id="cotModal" hidden role="dialog" aria-modal="true" aria-label="Cotización mayorista">
+  <div class="modal-card">
+    <button class="xbtn modal-x" data-action="modal-close" aria-label="Cerrar">✕</button>
+    <div class="cot-head">
+      <span class="kicker">respuesta en menos de 24 h hábiles</span>
+      <h2 class="modal-title">COTIZACIÓN MAYORISTA</h2>
+    </div>
+    <form id="cotForm" class="form" novalidate>
+      <div class="form-row">
+        <label>Empresa o nombre<input type="text" name="empresa" required placeholder="Constructora Los Álamos"></label>
+        <label>RUT <small>(opcional)</small><input type="text" name="rut" placeholder="76.123.456-7"></label>
+      </div>
+      <label>Correo<input type="email" name="correo" required placeholder="compras@empresa.cl"></label>
+      <label>¿Qué necesitas?<textarea name="detalle" rows="3" required placeholder="Ej: 200 discos de corte 4½”, 40 pares de guantes, 10 cascos…"></textarea></label>
+      <button class="btn btn-green btn-block" type="submit">Enviar cotización</button>
+    </form>
+  </div>
+</div>
+
+<div class="toasts" id="toasts" aria-live="polite"></div>
+
+<script src="js/icons.js"></script>
+<script src="js/products.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
