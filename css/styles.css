@@ -121,6 +121,7 @@ h1,h2,h3{line-height:1.12;text-wrap:balance}
 .header-in{display:flex;align-items:center;gap:22px;padding-block:14px}
 .logo{display:flex;align-items:center;gap:11px;text-decoration:none;flex-shrink:0}
 .logo-nut{width:46px;height:46px;transition:transform .5s var(--ease)}
+.logo-nut img{width:100%;height:100%;object-fit:contain;border-radius:8px}
 .logo:hover .logo-nut{transform:rotate(120deg)}
 .logo-txt{display:grid;line-height:1}
 .logo-name{font-size:1.55rem;letter-spacing:1px}
@@ -272,6 +273,17 @@ h1,h2,h3{line-height:1.12;text-wrap:balance}
 .sec-rule i{width:90px;height:0;border-top:2.5px dashed var(--ink-soft);opacity:.5}
 .sec-rule svg{width:26px;height:26px}
 .sec-head-split{display:flex;align-items:end;justify-content:space-between;gap:24px;text-align:left;flex-wrap:wrap}
+
+/* ═══════════ GALERÍA ═══════════ */
+.gallery-section{padding-block:72px 24px}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.gallery-photo{
+  border:2.5px solid var(--ink);border-radius:16px;overflow:hidden;
+  box-shadow:var(--shadow-card);aspect-ratio:4/3;
+}
+.gallery-photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s var(--ease)}
+.gallery-photo:hover img{transform:scale(1.06)}
+@media(max-width:760px){.gallery-grid{grid-template-columns:1fr}}
 
 /* ═══════════ SERVICIOS ═══════════ */
 .services{padding-block:64px 30px}
