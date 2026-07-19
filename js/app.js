@@ -6,6 +6,9 @@
 (function () {
   'use strict';
 
+  /* Con JS presente se habilitan los estados ocultos de .reveal/.rise (sin JS, todo visible) */
+  document.documentElement.classList.add('js');
+
   /* ── helpers ── */
   const $ = (s, c) => (c || document).querySelector(s);
   const $$ = (s, c) => Array.prototype.slice.call((c || document).querySelectorAll(s));
